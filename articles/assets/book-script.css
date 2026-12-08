@@ -1,0 +1,7 @@
+/* Shared book typography for Arabic and Urdu in both articles. */
+.book-article [lang="ar"], .reader-shell [lang="ar"] {font-family:"Aref Ruqaa","Noto Naskh Arabic",serif !important;font-style:normal !important}
+.book-article [lang="ur"], .reader-shell [lang="ur"] {font-family:"Gulzar","Noto Nastaliq Urdu",serif !important;font-style:normal !important}
+.book-article .book-content .script-block[lang="ar"]:not(.invocation-line), .reader-shell .article-content .script[lang="ar"] {font-size:clamp(27px,3vw,32px);line-height:2.25}
+.book-article .book-content .script-block[lang="ur"], .reader-shell .article-content .script[lang="ur"] {font-size:clamp(21px,2.4vw,25px);line-height:2.7}
+.book-article .book-content .script-block[lang="ur"] [lang="ar"] {font-family:"Gulzar","Noto Nastaliq Urdu",serif !important}
+.book-article .book-content .script-block, .reader-shell .article-content .script {overflow-wrap:anywhere}
